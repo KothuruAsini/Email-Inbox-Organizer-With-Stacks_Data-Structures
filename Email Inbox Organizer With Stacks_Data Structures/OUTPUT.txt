@@ -1,0 +1,39 @@
+INPUT
+Email Inbox Organizer 
+1. Add email to inbox 
+2. Mark email as important 
+3. Mark email as read 
+4. Archive email 
+5. Exit 
+
+OUTPUT
+Enter your choice: 1 
+Sender: john@example.com 
+Subject: Meeting Reminder Content: Don’t forget the meeting tomorrow at 10 AM. 
+Email added to inbox. 
+Email Inbox Organizer
+1. Add email to inbox 
+2. Mark email as important 
+3. Mark email as read 
+4. Archive email 
+5. Exit 
+Enter your choice: 2 
+Email marked as important. 
+Email Inbox Organizer 
+1. Add email to inbox 
+2. Mark email as important 
+3. Mark email as read 
+4. Archive email 
+5. Exit 
+Enter your choice: 3 
+Email marked as read.Email Inbox Organizer 
+Enter your choice: 4 
+Email archived. 
+Email Inbox Organizer 
+1. Add email to inbox 
+2. Mark email as important 
+3. Mark email as read 
+4. Archive email 
+5. Exit 
+Enter your choice: 5 
+Exiting
